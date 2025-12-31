@@ -1,0 +1,29 @@
+spring:
+
+  application:
+    name: concurrency-control
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  datasource:
+    url: jdbc:h2:mem:product_database
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+
+  h2:
+    console:
+      enabled: true
+
+logging:
+  level:
+    root: OFF
+    edu.concurrency: INFO
+    org.springframework: OFF
+    org.hibernate: OFF

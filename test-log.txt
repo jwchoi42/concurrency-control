@@ -1,0 +1,220 @@
+    15:27:08.140 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [edu.concurrency.product.ProductStockConcurrencyTest]: ProductStockConcurrencyTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+    15:27:08.219 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration edu.concurrency.ConcurrencyControlApplication for test class edu.concurrency.product.ProductStockConcurrencyTest
+    2025-12-31T15:27:08.556+09:00  INFO 14776 --- [concurrency-control] [    Test worker] e.c.product.ProductStockConcurrencyTest  : Starting ProductStockConcurrencyTest using Java 17.0.16 with PID 14776 (started by JWC in C:\private-lesson\practice\concurrency-control)
+    2025-12-31T15:27:08.572+09:00  INFO 14776 --- [concurrency-control] [    Test worker] e.c.product.ProductStockConcurrencyTest  : No active profile set, falling back to 1 default profile: "default"
+    2025-12-31T15:27:11.893+09:00  INFO 14776 --- [concurrency-control] [    Test worker] e.c.product.ProductStockConcurrencyTest  : Started ProductStockConcurrencyTest in 3.59 seconds (process running for 4.598)
+    2025-12-31T15:27:12.378+09:00  INFO 14776 --- [concurrency-control] [    Test worker] e.c.product.ProductStockConcurrencyTest  : [1. Synchronized] Test Start - Product ID: 1 / Stock Quantity: 10
+    2025-12-31T15:27:12.378+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-3] e.c.product.ProductStockFacade           : User 3 acquired Synchronized Lock
+    2025-12-31T15:27:12.502+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-3] edu.concurrency.product.ProductService   : User 3 bought 1 unit(s) of product.
+    2025-12-31T15:27:12.513+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-3] e.c.product.ProductStockFacade           : User 3 released Synchronized Lock
+    2025-12-31T15:27:12.513+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-7] e.c.product.ProductStockFacade           : User 7 acquired Synchronized Lock
+    2025-12-31T15:27:12.617+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-7] edu.concurrency.product.ProductService   : User 7 bought 1 unit(s) of product.
+    2025-12-31T15:27:12.619+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-7] e.c.product.ProductStockFacade           : User 7 released Synchronized Lock
+    2025-12-31T15:27:12.619+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-9] e.c.product.ProductStockFacade           : User 9 acquired Synchronized Lock
+    2025-12-31T15:27:12.722+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-9] edu.concurrency.product.ProductService   : User 9 bought 1 unit(s) of product.
+    2025-12-31T15:27:12.723+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-9] e.c.product.ProductStockFacade           : User 9 released Synchronized Lock
+    2025-12-31T15:27:12.724+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-8] e.c.product.ProductStockFacade           : User 8 acquired Synchronized Lock
+    2025-12-31T15:27:12.827+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-8] edu.concurrency.product.ProductService   : User 8 bought 1 unit(s) of product.
+    2025-12-31T15:27:12.828+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-8] e.c.product.ProductStockFacade           : User 8 released Synchronized Lock
+    2025-12-31T15:27:12.829+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-6] e.c.product.ProductStockFacade           : User 6 acquired Synchronized Lock
+    2025-12-31T15:27:12.932+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-6] edu.concurrency.product.ProductService   : User 6 bought 1 unit(s) of product.
+    2025-12-31T15:27:12.933+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-6] e.c.product.ProductStockFacade           : User 6 released Synchronized Lock
+    2025-12-31T15:27:12.934+09:00  INFO 14776 --- [concurrency-control] [ool-2-thread-10] e.c.product.ProductStockFacade           : User 10 acquired Synchronized Lock
+    2025-12-31T15:27:13.048+09:00  INFO 14776 --- [concurrency-control] [ool-2-thread-10] edu.concurrency.product.ProductService   : User 10 bought 1 unit(s) of product.
+    2025-12-31T15:27:13.048+09:00  INFO 14776 --- [concurrency-control] [ool-2-thread-10] e.c.product.ProductStockFacade           : User 10 released Synchronized Lock
+    2025-12-31T15:27:13.048+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-2] e.c.product.ProductStockFacade           : User 2 acquired Synchronized Lock
+    2025-12-31T15:27:13.152+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-2] edu.concurrency.product.ProductService   : User 2 bought 1 unit(s) of product.
+    2025-12-31T15:27:13.152+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-2] e.c.product.ProductStockFacade           : User 2 released Synchronized Lock
+    2025-12-31T15:27:13.152+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-1] e.c.product.ProductStockFacade           : User 1 acquired Synchronized Lock
+    2025-12-31T15:27:13.267+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-1] edu.concurrency.product.ProductService   : User 1 bought 1 unit(s) of product.
+    2025-12-31T15:27:13.268+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-1] e.c.product.ProductStockFacade           : User 1 released Synchronized Lock
+    2025-12-31T15:27:13.269+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-5] e.c.product.ProductStockFacade           : User 5 acquired Synchronized Lock
+    2025-12-31T15:27:13.382+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-5] edu.concurrency.product.ProductService   : User 5 bought 1 unit(s) of product.
+    2025-12-31T15:27:13.382+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-5] e.c.product.ProductStockFacade           : User 5 released Synchronized Lock
+    2025-12-31T15:27:13.382+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-4] e.c.product.ProductStockFacade           : User 4 acquired Synchronized Lock
+    2025-12-31T15:27:13.491+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-4] edu.concurrency.product.ProductService   : User 4 bought 1 unit(s) of product.
+    2025-12-31T15:27:13.493+09:00  INFO 14776 --- [concurrency-control] [pool-2-thread-4] e.c.product.ProductStockFacade           : User 4 released Synchronized Lock
+    2025-12-31T15:27:13.497+09:00  INFO 14776 --- [concurrency-control] [    Test worker] e.c.product.ProductStockConcurrencyTest  : [1. Synchronized] Test End - Product ID: 1 / Stock Quantity: 0 (Expected Stock Quantity: 0)
+    2025-12-31T15:27:13.605+09:00  INFO 14776 --- [concurrency-control] [    Test worker] e.c.product.ProductStockConcurrencyTest  : [2. Lock] Test Start - Product ID: 2 / Stock Quantity: 10
+    2025-12-31T15:27:13.606+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-3] e.c.product.ProductStockFacade           : User 3 waiting for Lock
+    2025-12-31T15:27:13.606+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-5] e.c.product.ProductStockFacade           : User 5 waiting for Lock
+    2025-12-31T15:27:13.606+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-8] e.c.product.ProductStockFacade           : User 8 waiting for Lock
+    2025-12-31T15:27:13.606+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-1] e.c.product.ProductStockFacade           : User 1 waiting for Lock
+    2025-12-31T15:27:13.606+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-4] e.c.product.ProductStockFacade           : User 4 waiting for Lock
+    2025-12-31T15:27:13.606+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-2] e.c.product.ProductStockFacade           : User 2 waiting for Lock
+    2025-12-31T15:27:13.606+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-3] e.c.product.ProductStockFacade           : User 3 acquired Lock
+    2025-12-31T15:27:13.606+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-6] e.c.product.ProductStockFacade           : User 6 waiting for Lock
+    2025-12-31T15:27:13.606+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-7] e.c.product.ProductStockFacade           : User 7 waiting for Lock
+    2025-12-31T15:27:13.606+09:00  INFO 14776 --- [concurrency-control] [ool-3-thread-10] e.c.product.ProductStockFacade           : User 10 waiting for Lock
+    2025-12-31T15:27:13.606+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-9] e.c.product.ProductStockFacade           : User 9 waiting for Lock
+    2025-12-31T15:27:13.717+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-3] edu.concurrency.product.ProductService   : User 3 bought 1 unit(s) of product.
+    2025-12-31T15:27:13.721+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-5] e.c.product.ProductStockFacade           : User 5 acquired Lock
+    2025-12-31T15:27:13.721+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-3] e.c.product.ProductStockFacade           : User 3 released Lock
+    2025-12-31T15:27:13.828+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-5] edu.concurrency.product.ProductService   : User 5 bought 1 unit(s) of product.
+    2025-12-31T15:27:13.829+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-5] e.c.product.ProductStockFacade           : User 5 released Lock
+    2025-12-31T15:27:13.829+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-8] e.c.product.ProductStockFacade           : User 8 acquired Lock
+    2025-12-31T15:27:13.934+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-8] edu.concurrency.product.ProductService   : User 8 bought 1 unit(s) of product.
+    2025-12-31T15:27:13.935+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-1] e.c.product.ProductStockFacade           : User 1 acquired Lock
+    2025-12-31T15:27:13.935+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-8] e.c.product.ProductStockFacade           : User 8 released Lock
+    2025-12-31T15:27:14.039+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-1] edu.concurrency.product.ProductService   : User 1 bought 1 unit(s) of product.
+    2025-12-31T15:27:14.041+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-1] e.c.product.ProductStockFacade           : User 1 released Lock
+    2025-12-31T15:27:14.041+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-4] e.c.product.ProductStockFacade           : User 4 acquired Lock
+    2025-12-31T15:27:14.151+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-4] edu.concurrency.product.ProductService   : User 4 bought 1 unit(s) of product.
+    2025-12-31T15:27:14.153+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-4] e.c.product.ProductStockFacade           : User 4 released Lock
+    2025-12-31T15:27:14.153+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-2] e.c.product.ProductStockFacade           : User 2 acquired Lock
+    2025-12-31T15:27:14.266+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-2] edu.concurrency.product.ProductService   : User 2 bought 1 unit(s) of product.
+    2025-12-31T15:27:14.267+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-2] e.c.product.ProductStockFacade           : User 2 released Lock
+    2025-12-31T15:27:14.267+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-6] e.c.product.ProductStockFacade           : User 6 acquired Lock
+    2025-12-31T15:27:14.380+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-6] edu.concurrency.product.ProductService   : User 6 bought 1 unit(s) of product.
+    2025-12-31T15:27:14.381+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-6] e.c.product.ProductStockFacade           : User 6 released Lock
+    2025-12-31T15:27:14.381+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-7] e.c.product.ProductStockFacade           : User 7 acquired Lock
+    2025-12-31T15:27:14.501+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-7] edu.concurrency.product.ProductService   : User 7 bought 1 unit(s) of product.
+    2025-12-31T15:27:14.503+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-7] e.c.product.ProductStockFacade           : User 7 released Lock
+    2025-12-31T15:27:14.503+09:00  INFO 14776 --- [concurrency-control] [ool-3-thread-10] e.c.product.ProductStockFacade           : User 10 acquired Lock
+    2025-12-31T15:27:14.607+09:00  INFO 14776 --- [concurrency-control] [ool-3-thread-10] edu.concurrency.product.ProductService   : User 10 bought 1 unit(s) of product.
+    2025-12-31T15:27:14.609+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-9] e.c.product.ProductStockFacade           : User 9 acquired Lock
+    2025-12-31T15:27:14.609+09:00  INFO 14776 --- [concurrency-control] [ool-3-thread-10] e.c.product.ProductStockFacade           : User 10 released Lock
+    2025-12-31T15:27:14.714+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-9] edu.concurrency.product.ProductService   : User 9 bought 1 unit(s) of product.
+    2025-12-31T15:27:14.715+09:00  INFO 14776 --- [concurrency-control] [pool-3-thread-9] e.c.product.ProductStockFacade           : User 9 released Lock
+    2025-12-31T15:27:14.717+09:00  INFO 14776 --- [concurrency-control] [    Test worker] e.c.product.ProductStockConcurrencyTest  : [2. Lock] Test End - Product ID: 2 / Stock Quantity: 0 (Expected Stock Quantity: 0)
+    2025-12-31T15:27:14.723+09:00  INFO 14776 --- [concurrency-control] [    Test worker] e.c.product.ProductStockConcurrencyTest  : [3. Pessimistic Lock] Test Start - Product ID: 3 / Stock Quantity: 10
+    2025-12-31T15:27:14.723+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-3] edu.concurrency.product.ProductService   : User 3 waiting for Pessimistic Lock...
+    2025-12-31T15:27:14.723+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-2] edu.concurrency.product.ProductService   : User 2 waiting for Pessimistic Lock...
+    2025-12-31T15:27:14.723+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-4] edu.concurrency.product.ProductService   : User 4 waiting for Pessimistic Lock...
+    2025-12-31T15:27:14.723+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-5] edu.concurrency.product.ProductService   : User 5 waiting for Pessimistic Lock...
+    2025-12-31T15:27:14.725+09:00  INFO 14776 --- [concurrency-control] [ool-4-thread-10] edu.concurrency.product.ProductService   : User 10 waiting for Pessimistic Lock...
+    2025-12-31T15:27:14.723+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-1] edu.concurrency.product.ProductService   : User 1 waiting for Pessimistic Lock...
+    2025-12-31T15:27:14.723+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-6] edu.concurrency.product.ProductService   : User 6 waiting for Pessimistic Lock...
+    2025-12-31T15:27:14.723+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-7] edu.concurrency.product.ProductService   : User 7 waiting for Pessimistic Lock...
+    2025-12-31T15:27:14.725+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-9] edu.concurrency.product.ProductService   : User 9 waiting for Pessimistic Lock...
+    2025-12-31T15:27:14.725+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-8] edu.concurrency.product.ProductService   : User 8 waiting for Pessimistic Lock...
+    2025-12-31T15:27:14.768+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-6] edu.concurrency.product.ProductService   : User 6 acquired Pessimistic Lock
+    2025-12-31T15:27:14.869+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-6] edu.concurrency.product.ProductService   : User 6 bought 1 unit(s) of product.
+    2025-12-31T15:27:14.869+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-6] edu.concurrency.product.ProductService   : User 6 released Pessimistic Lock
+    2025-12-31T15:27:14.872+09:00  INFO 14776 --- [concurrency-control] [ool-4-thread-10] edu.concurrency.product.ProductService   : User 10 acquired Pessimistic Lock
+    2025-12-31T15:27:14.983+09:00  INFO 14776 --- [concurrency-control] [ool-4-thread-10] edu.concurrency.product.ProductService   : User 10 bought 1 unit(s) of product.
+    2025-12-31T15:27:14.983+09:00  INFO 14776 --- [concurrency-control] [ool-4-thread-10] edu.concurrency.product.ProductService   : User 10 released Pessimistic Lock
+    2025-12-31T15:27:14.985+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-3] edu.concurrency.product.ProductService   : User 3 acquired Pessimistic Lock
+    2025-12-31T15:27:15.088+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-3] edu.concurrency.product.ProductService   : User 3 bought 1 unit(s) of product.
+    2025-12-31T15:27:15.088+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-3] edu.concurrency.product.ProductService   : User 3 released Pessimistic Lock
+    2025-12-31T15:27:15.090+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-8] edu.concurrency.product.ProductService   : User 8 acquired Pessimistic Lock
+    2025-12-31T15:27:15.202+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-8] edu.concurrency.product.ProductService   : User 8 bought 1 unit(s) of product.
+    2025-12-31T15:27:15.202+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-8] edu.concurrency.product.ProductService   : User 8 released Pessimistic Lock
+    2025-12-31T15:27:15.205+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-9] edu.concurrency.product.ProductService   : User 9 acquired Pessimistic Lock
+    2025-12-31T15:27:15.317+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-9] edu.concurrency.product.ProductService   : User 9 bought 1 unit(s) of product.
+    2025-12-31T15:27:15.317+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-9] edu.concurrency.product.ProductService   : User 9 released Pessimistic Lock
+    2025-12-31T15:27:15.319+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-7] edu.concurrency.product.ProductService   : User 7 acquired Pessimistic Lock
+    2025-12-31T15:27:15.423+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-7] edu.concurrency.product.ProductService   : User 7 bought 1 unit(s) of product.
+    2025-12-31T15:27:15.423+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-7] edu.concurrency.product.ProductService   : User 7 released Pessimistic Lock
+    2025-12-31T15:27:15.425+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-4] edu.concurrency.product.ProductService   : User 4 acquired Pessimistic Lock
+    2025-12-31T15:27:15.535+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-4] edu.concurrency.product.ProductService   : User 4 bought 1 unit(s) of product.
+    2025-12-31T15:27:15.535+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-4] edu.concurrency.product.ProductService   : User 4 released Pessimistic Lock
+    2025-12-31T15:27:15.538+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-1] edu.concurrency.product.ProductService   : User 1 acquired Pessimistic Lock
+    2025-12-31T15:27:15.652+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-1] edu.concurrency.product.ProductService   : User 1 bought 1 unit(s) of product.
+    2025-12-31T15:27:15.652+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-1] edu.concurrency.product.ProductService   : User 1 released Pessimistic Lock
+    2025-12-31T15:27:15.655+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-2] edu.concurrency.product.ProductService   : User 2 acquired Pessimistic Lock
+    2025-12-31T15:27:15.767+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-2] edu.concurrency.product.ProductService   : User 2 bought 1 unit(s) of product.
+    2025-12-31T15:27:15.767+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-2] edu.concurrency.product.ProductService   : User 2 released Pessimistic Lock
+    2025-12-31T15:27:15.769+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-5] edu.concurrency.product.ProductService   : User 5 acquired Pessimistic Lock
+    2025-12-31T15:27:15.883+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-5] edu.concurrency.product.ProductService   : User 5 bought 1 unit(s) of product.
+    2025-12-31T15:27:15.883+09:00  INFO 14776 --- [concurrency-control] [pool-4-thread-5] edu.concurrency.product.ProductService   : User 5 released Pessimistic Lock
+    2025-12-31T15:27:15.887+09:00  INFO 14776 --- [concurrency-control] [    Test worker] e.c.product.ProductStockConcurrencyTest  : [3. Pessimistic Lock] Test End - Product ID: 3 / Stock Quantity: 0 (Expected Stock Quantity: 0)
+    2025-12-31T15:27:15.891+09:00  INFO 14776 --- [concurrency-control] [    Test worker] e.c.product.ProductStockConcurrencyTest  : [4. Optimistic Lock] Test Start - Product ID: 4 / Stock Quantity: 10
+    2025-12-31T15:27:16.003+09:00  INFO 14776 --- [concurrency-control] [pool-5-thread-5] e.c.product.ProductStockFacade           : User 5 bought 1 unit(s) of product (OptimisticLock, 0 retries)
+    2025-12-31T15:27:16.014+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-7] e.c.product.ProductStockFacade           : User 7 encountered Optimistic Lock conflict, retrying... (attempt: 1)
+    2025-12-31T15:27:16.014+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-9] e.c.product.ProductStockFacade           : User 9 encountered Optimistic Lock conflict, retrying... (attempt: 1)
+    2025-12-31T15:27:16.014+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-4] e.c.product.ProductStockFacade           : User 4 encountered Optimistic Lock conflict, retrying... (attempt: 1)
+    2025-12-31T15:27:16.014+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-2] e.c.product.ProductStockFacade           : User 2 encountered Optimistic Lock conflict, retrying... (attempt: 1)
+    2025-12-31T15:27:16.014+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-1] e.c.product.ProductStockFacade           : User 1 encountered Optimistic Lock conflict, retrying... (attempt: 1)
+    2025-12-31T15:27:16.014+09:00  WARN 14776 --- [concurrency-control] [ool-5-thread-10] e.c.product.ProductStockFacade           : User 10 encountered Optimistic Lock conflict, retrying... (attempt: 1)
+    2025-12-31T15:27:16.014+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-6] e.c.product.ProductStockFacade           : User 6 encountered Optimistic Lock conflict, retrying... (attempt: 1)
+    2025-12-31T15:27:16.014+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-8] e.c.product.ProductStockFacade           : User 8 encountered Optimistic Lock conflict, retrying... (attempt: 1)
+    2025-12-31T15:27:16.014+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-3] e.c.product.ProductStockFacade           : User 3 encountered Optimistic Lock conflict, retrying... (attempt: 1)
+    2025-12-31T15:27:16.237+09:00  INFO 14776 --- [concurrency-control] [pool-5-thread-9] e.c.product.ProductStockFacade           : User 9 bought 1 unit(s) of product (OptimisticLock, 1 retries)
+    2025-12-31T15:27:16.237+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-7] e.c.product.ProductStockFacade           : User 7 encountered Optimistic Lock conflict, retrying... (attempt: 2)
+    2025-12-31T15:27:16.237+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-2] e.c.product.ProductStockFacade           : User 2 encountered Optimistic Lock conflict, retrying... (attempt: 2)
+    2025-12-31T15:27:16.237+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-4] e.c.product.ProductStockFacade           : User 4 encountered Optimistic Lock conflict, retrying... (attempt: 2)
+    2025-12-31T15:27:16.237+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-8] e.c.product.ProductStockFacade           : User 8 encountered Optimistic Lock conflict, retrying... (attempt: 2)
+    2025-12-31T15:27:16.238+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-1] e.c.product.ProductStockFacade           : User 1 encountered Optimistic Lock conflict, retrying... (attempt: 2)
+    2025-12-31T15:27:16.238+09:00  WARN 14776 --- [concurrency-control] [ool-5-thread-10] e.c.product.ProductStockFacade           : User 10 encountered Optimistic Lock conflict, retrying... (attempt: 2)
+    2025-12-31T15:27:16.238+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-6] e.c.product.ProductStockFacade           : User 6 encountered Optimistic Lock conflict, retrying... (attempt: 2)
+    2025-12-31T15:27:16.238+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-3] e.c.product.ProductStockFacade           : User 3 encountered Optimistic Lock conflict, retrying... (attempt: 2)
+    2025-12-31T15:27:16.456+09:00  INFO 14776 --- [concurrency-control] [pool-5-thread-2] e.c.product.ProductStockFacade           : User 2 bought 1 unit(s) of product (OptimisticLock, 2 retries)
+    2025-12-31T15:27:16.457+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-1] e.c.product.ProductStockFacade           : User 1 encountered Optimistic Lock conflict, retrying... (attempt: 3)
+    2025-12-31T15:27:16.458+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-3] e.c.product.ProductStockFacade           : User 3 encountered Optimistic Lock conflict, retrying... (attempt: 3)
+    2025-12-31T15:27:16.459+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-6] e.c.product.ProductStockFacade           : User 6 encountered Optimistic Lock conflict, retrying... (attempt: 3)
+    2025-12-31T15:27:16.459+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-7] e.c.product.ProductStockFacade           : User 7 encountered Optimistic Lock conflict, retrying... (attempt: 3)
+    2025-12-31T15:27:16.459+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-4] e.c.product.ProductStockFacade           : User 4 encountered Optimistic Lock conflict, retrying... (attempt: 3)
+    2025-12-31T15:27:16.462+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-8] e.c.product.ProductStockFacade           : User 8 encountered Optimistic Lock conflict, retrying... (attempt: 3)
+    2025-12-31T15:27:16.462+09:00  WARN 14776 --- [concurrency-control] [ool-5-thread-10] e.c.product.ProductStockFacade           : User 10 encountered Optimistic Lock conflict, retrying... (attempt: 3)
+    2025-12-31T15:27:16.686+09:00  INFO 14776 --- [concurrency-control] [pool-5-thread-3] e.c.product.ProductStockFacade           : User 3 bought 1 unit(s) of product (OptimisticLock, 3 retries)
+    2025-12-31T15:27:16.687+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-4] e.c.product.ProductStockFacade           : User 4 encountered Optimistic Lock conflict, retrying... (attempt: 4)
+    2025-12-31T15:27:16.687+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-6] e.c.product.ProductStockFacade           : User 6 encountered Optimistic Lock conflict, retrying... (attempt: 4)
+    2025-12-31T15:27:16.687+09:00  WARN 14776 --- [concurrency-control] [ool-5-thread-10] e.c.product.ProductStockFacade           : User 10 encountered Optimistic Lock conflict, retrying... (attempt: 4)
+    2025-12-31T15:27:16.688+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-1] e.c.product.ProductStockFacade           : User 1 encountered Optimistic Lock conflict, retrying... (attempt: 4)
+    2025-12-31T15:27:16.688+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-7] e.c.product.ProductStockFacade           : User 7 encountered Optimistic Lock conflict, retrying... (attempt: 4)
+    2025-12-31T15:27:16.688+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-8] e.c.product.ProductStockFacade           : User 8 encountered Optimistic Lock conflict, retrying... (attempt: 4)
+    2025-12-31T15:27:16.904+09:00  INFO 14776 --- [concurrency-control] [pool-5-thread-6] e.c.product.ProductStockFacade           : User 6 bought 1 unit(s) of product (OptimisticLock, 4 retries)
+    2025-12-31T15:27:16.904+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-7] e.c.product.ProductStockFacade           : User 7 encountered Optimistic Lock conflict, retrying... (attempt: 5)
+    2025-12-31T15:27:16.905+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-4] e.c.product.ProductStockFacade           : User 4 encountered Optimistic Lock conflict, retrying... (attempt: 5)
+    2025-12-31T15:27:16.905+09:00  WARN 14776 --- [concurrency-control] [ool-5-thread-10] e.c.product.ProductStockFacade           : User 10 encountered Optimistic Lock conflict, retrying... (attempt: 5)
+    2025-12-31T15:27:16.905+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-8] e.c.product.ProductStockFacade           : User 8 encountered Optimistic Lock conflict, retrying... (attempt: 5)
+    2025-12-31T15:27:16.905+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-1] e.c.product.ProductStockFacade           : User 1 encountered Optimistic Lock conflict, retrying... (attempt: 5)
+    2025-12-31T15:27:17.122+09:00  INFO 14776 --- [concurrency-control] [pool-5-thread-1] e.c.product.ProductStockFacade           : User 1 bought 1 unit(s) of product (OptimisticLock, 5 retries)
+    2025-12-31T15:27:17.123+09:00  WARN 14776 --- [concurrency-control] [ool-5-thread-10] e.c.product.ProductStockFacade           : User 10 encountered Optimistic Lock conflict, retrying... (attempt: 6)
+    2025-12-31T15:27:17.123+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-8] e.c.product.ProductStockFacade           : User 8 encountered Optimistic Lock conflict, retrying... (attempt: 6)
+    2025-12-31T15:27:17.123+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-7] e.c.product.ProductStockFacade           : User 7 encountered Optimistic Lock conflict, retrying... (attempt: 6)
+    2025-12-31T15:27:17.124+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-4] e.c.product.ProductStockFacade           : User 4 encountered Optimistic Lock conflict, retrying... (attempt: 6)
+    2025-12-31T15:27:17.335+09:00  INFO 14776 --- [concurrency-control] [pool-5-thread-4] e.c.product.ProductStockFacade           : User 4 bought 1 unit(s) of product (OptimisticLock, 6 retries)
+    2025-12-31T15:27:17.335+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-8] e.c.product.ProductStockFacade           : User 8 encountered Optimistic Lock conflict, retrying... (attempt: 7)
+    2025-12-31T15:27:17.335+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-7] e.c.product.ProductStockFacade           : User 7 encountered Optimistic Lock conflict, retrying... (attempt: 7)
+    2025-12-31T15:27:17.336+09:00  WARN 14776 --- [concurrency-control] [ool-5-thread-10] e.c.product.ProductStockFacade           : User 10 encountered Optimistic Lock conflict, retrying... (attempt: 7)
+    2025-12-31T15:27:17.556+09:00  INFO 14776 --- [concurrency-control] [pool-5-thread-8] e.c.product.ProductStockFacade           : User 8 bought 1 unit(s) of product (OptimisticLock, 7 retries)
+    2025-12-31T15:27:17.560+09:00  WARN 14776 --- [concurrency-control] [pool-5-thread-7] e.c.product.ProductStockFacade           : User 7 encountered Optimistic Lock conflict, retrying... (attempt: 8)
+    2025-12-31T15:27:17.564+09:00  WARN 14776 --- [concurrency-control] [ool-5-thread-10] e.c.product.ProductStockFacade           : User 10 encountered Optimistic Lock conflict, retrying... (attempt: 8)
+    2025-12-31T15:27:17.788+09:00  INFO 14776 --- [concurrency-control] [pool-5-thread-7] e.c.product.ProductStockFacade           : User 7 bought 1 unit(s) of product (OptimisticLock, 8 retries)
+    2025-12-31T15:27:17.789+09:00  WARN 14776 --- [concurrency-control] [ool-5-thread-10] e.c.product.ProductStockFacade           : User 10 encountered Optimistic Lock conflict, retrying... (attempt: 9)
+    2025-12-31T15:27:18.008+09:00  INFO 14776 --- [concurrency-control] [ool-5-thread-10] e.c.product.ProductStockFacade           : User 10 bought 1 unit(s) of product (OptimisticLock, 9 retries)
+    2025-12-31T15:27:18.009+09:00  INFO 14776 --- [concurrency-control] [    Test worker] e.c.product.ProductStockConcurrencyTest  : [4. Optimistic Lock] Test End - Product ID: 4 / Stock Quantity: 0 (Expected Stock Quantity: 0)
+    2025-12-31T15:27:18.018+09:00  INFO 14776 --- [concurrency-control] [    Test worker] e.c.product.ProductStockConcurrencyTest  : [5. Distributed Lock] Test Start - Product ID: 5 / Stock Quantity: 10
+    2025-12-31T15:27:18.020+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-2] e.c.product.ProductStockFacade           : User 2 waiting for Distributed Lock...
+    2025-12-31T15:27:18.020+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-8] e.c.product.ProductStockFacade           : User 8 waiting for Distributed Lock...
+    2025-12-31T15:27:18.020+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-2] e.c.product.ProductStockFacade           : User 2 acquired Distributed Lock
+    2025-12-31T15:27:18.020+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-3] e.c.product.ProductStockFacade           : User 3 waiting for Distributed Lock...
+    2025-12-31T15:27:18.020+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-1] e.c.product.ProductStockFacade           : User 1 waiting for Distributed Lock...
+    2025-12-31T15:27:18.020+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-4] e.c.product.ProductStockFacade           : User 4 waiting for Distributed Lock...
+    2025-12-31T15:27:18.020+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-7] e.c.product.ProductStockFacade           : User 7 waiting for Distributed Lock...
+    2025-12-31T15:27:18.020+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-5] e.c.product.ProductStockFacade           : User 5 waiting for Distributed Lock...
+    2025-12-31T15:27:18.020+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-6] e.c.product.ProductStockFacade           : User 6 waiting for Distributed Lock...
+    2025-12-31T15:27:18.020+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-9] e.c.product.ProductStockFacade           : User 9 waiting for Distributed Lock...
+    2025-12-31T15:27:18.020+09:00  INFO 14776 --- [concurrency-control] [ool-6-thread-10] e.c.product.ProductStockFacade           : User 10 waiting for Distributed Lock...
+    2025-12-31T15:27:18.135+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-2] edu.concurrency.product.ProductService   : User 2 bought 1 unit(s) of product.
+    2025-12-31T15:27:18.135+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-2] e.c.product.ProductStockFacade           : User 2 released Distributed Lock
+    2025-12-31T15:27:18.150+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-7] e.c.product.ProductStockFacade           : User 7 acquired Distributed Lock
+    2025-12-31T15:27:18.254+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-7] edu.concurrency.product.ProductService   : User 7 bought 1 unit(s) of product.
+    2025-12-31T15:27:18.255+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-7] e.c.product.ProductStockFacade           : User 7 released Distributed Lock
+    2025-12-31T15:27:18.261+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-9] e.c.product.ProductStockFacade           : User 9 acquired Distributed Lock
+    2025-12-31T15:27:18.368+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-9] edu.concurrency.product.ProductService   : User 9 bought 1 unit(s) of product.
+    2025-12-31T15:27:18.369+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-9] e.c.product.ProductStockFacade           : User 9 released Distributed Lock
+    2025-12-31T15:27:18.385+09:00  INFO 14776 --- [concurrency-control] [ool-6-thread-10] e.c.product.ProductStockFacade           : User 10 acquired Distributed Lock
+    2025-12-31T15:27:18.487+09:00  INFO 14776 --- [concurrency-control] [ool-6-thread-10] edu.concurrency.product.ProductService   : User 10 bought 1 unit(s) of product.
+    2025-12-31T15:27:18.487+09:00  INFO 14776 --- [concurrency-control] [ool-6-thread-10] e.c.product.ProductStockFacade           : User 10 released Distributed Lock
+    2025-12-31T15:27:18.502+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-5] e.c.product.ProductStockFacade           : User 5 acquired Distributed Lock
+    2025-12-31T15:27:18.605+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-5] edu.concurrency.product.ProductService   : User 5 bought 1 unit(s) of product.
+    2025-12-31T15:27:18.606+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-5] e.c.product.ProductStockFacade           : User 5 released Distributed Lock
+    2025-12-31T15:27:18.618+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-1] e.c.product.ProductStockFacade           : User 1 acquired Distributed Lock
+    2025-12-31T15:27:18.722+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-1] edu.concurrency.product.ProductService   : User 1 bought 1 unit(s) of product.
+    2025-12-31T15:27:18.723+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-1] e.c.product.ProductStockFacade           : User 1 released Distributed Lock
+    2025-12-31T15:27:18.735+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-3] e.c.product.ProductStockFacade           : User 3 acquired Distributed Lock
+    2025-12-31T15:27:18.838+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-3] edu.concurrency.product.ProductService   : User 3 bought 1 unit(s) of product.
+    2025-12-31T15:27:18.840+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-3] e.c.product.ProductStockFacade           : User 3 released Distributed Lock
+    2025-12-31T15:27:18.852+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-4] e.c.product.ProductStockFacade           : User 4 acquired Distributed Lock
+    2025-12-31T15:27:18.965+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-4] edu.concurrency.product.ProductService   : User 4 bought 1 unit(s) of product.
+    2025-12-31T15:27:18.966+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-4] e.c.product.ProductStockFacade           : User 4 released Distributed Lock
+    2025-12-31T15:27:18.983+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-6] e.c.product.ProductStockFacade           : User 6 acquired Distributed Lock
+    2025-12-31T15:27:19.102+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-6] edu.concurrency.product.ProductService   : User 6 bought 1 unit(s) of product.
+    2025-12-31T15:27:19.102+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-6] e.c.product.ProductStockFacade           : User 6 released Distributed Lock
+    2025-12-31T15:27:19.117+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-8] e.c.product.ProductStockFacade           : User 8 acquired Distributed Lock
+    2025-12-31T15:27:19.228+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-8] edu.concurrency.product.ProductService   : User 8 bought 1 unit(s) of product.
+    2025-12-31T15:27:19.229+09:00  INFO 14776 --- [concurrency-control] [pool-6-thread-8] e.c.product.ProductStockFacade           : User 8 released Distributed Lock
+    2025-12-31T15:27:19.231+09:00  INFO 14776 --- [concurrency-control] [    Test worker] e.c.product.ProductStockConcurrencyTest  : [5. Distributed Lock] Test End - Product ID: 5 / Stock Quantity: 0 (Expected Stock Quantity: 0)
